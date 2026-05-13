@@ -11,10 +11,10 @@ import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 
-import br.com.pereiraeng.graph.swing.m.VertexRendererM;
 import br.com.pereiraeng.graph.Edge;
 import br.com.pereiraeng.graph.GraphElement;
 import br.com.pereiraeng.graph.Vertex;
+import br.com.pereiraeng.graph.swing.m.VertexRendererM;
 import br.com.pereiraeng.swing.LeafOM;
 import br.com.pereiraeng.swing.interfaces.Click;
 import br.com.pereiraeng.swing.interfaces.DesM;

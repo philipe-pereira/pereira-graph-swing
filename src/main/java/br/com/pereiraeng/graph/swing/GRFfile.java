@@ -10,10 +10,10 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Map.Entry;
 
+import br.com.pereiraeng.core.ExtendedMath;
 import br.com.pereiraeng.graph.Vertex;
 import br.com.pereiraeng.graph.VertexObject;
 import br.com.pereiraeng.graph.numbered.VertexN;
-import br.com.pereiraeng.core.ExtendedMath;
 
 /**
  * Classe das funções que manipulam o arquivo GRF (coordenadas de vértices e

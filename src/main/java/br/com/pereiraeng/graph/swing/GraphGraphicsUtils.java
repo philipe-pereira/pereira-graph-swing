@@ -10,11 +10,11 @@ import java.util.LinkedHashSet;
 import java.util.Map;
 import java.util.Set;
 
-import br.com.pereiraeng.graph.GraphUtils;
 import br.com.pereiraeng.graph.Edge;
 import br.com.pereiraeng.graph.EdgeObject;
 import br.com.pereiraeng.graph.GraphElement;
 import br.com.pereiraeng.graph.GraphPath;
+import br.com.pereiraeng.graph.GraphUtils;
 import br.com.pereiraeng.graph.Vertex;
 import br.com.pereiraeng.graph.VertexObject;
 import br.com.pereiraeng.math.Board;

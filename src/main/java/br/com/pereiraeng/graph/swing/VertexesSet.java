@@ -13,8 +13,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.Map.Entry;
 
-import br.com.pereiraeng.graph.numbered.VertexN;
 import br.com.pereiraeng.graph.Vertex;
+import br.com.pereiraeng.graph.numbered.VertexN;
 import br.com.pereiraeng.math.Scale2DiOff;
 import br.com.pereiraeng.swing.interfaces.DesG;
 
